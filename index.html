@@ -41,19 +41,19 @@ footer{max-width:1400px;margin:0 auto;padding:0 20px 30px;color:var(--mut);font-
 <div id="lb"><button class="x" aria-label="닫기">×</button><button class="nv pv" aria-label="이전">‹</button><img alt=""><p></p><button class="nv nx" aria-label="다음">›</button></div>
 <footer>현장 실측과 협의 후 확정하는 초안입니다. 레퍼런스 사진은 '볼 점'에 적은 부분만 참고하며 현장 사진이 아닙니다.</footer>
 <script src="refs-data.js"></script>
-<script src="iot.js?v=20261130j"></script>
-<script src="power.js?v=20261130j"></script>
-<script src="net.js?v=20261130j"></script>
+<script src="iot.js?v=20261130k"></script>
+<script src="power.js?v=20261130k"></script>
+<script src="net.js?v=20261130k"></script>
 <script>
 'use strict';
-const V='20261130j';const $=s=>document.querySelector(s);
+const V='20261130k';const $=s=>document.querySelector(s);
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let filter='전체',shown=[],cur=0;
 const VB=[-3000,-3300,22600,17600];
 const PINS=[['entry',750,4350],['bath-a',3560,2300],['pantry',4450,3330],['kitchen',6650,3000],['utility',8650,780],['room-i',1300,7700],['extension-i',800,10650],['balcony',4950,10000],['bath-b',10300,4420],['room-f',9900,6550],['common',3500,5100],['misc',6450,5100]];
 const CAM='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg>';
 function plan(){return `<h1>기준평면도 (A-00)</h1><p class="mut">단위 mm · 벽 중심선 기준 · 실측 반영본. 도면을 누르면 전체 화면으로 열려 손가락으로 확대·축소·이동할 수 있고, 파란 사진 아이콘을 누르면 그 공간의 레퍼런스 사진으로 이동합니다.</p>
-<div class="tools"><a href="assets/plan-v2.svg?v=${V}" target="_blank" rel="noopener">새 창에서 원본 열기</a> · <a href="assets/print/A-00_기준평면도.pdf?v=${V}" target="_blank" rel="noopener">PDF 출력(A3)</a> · <a href="assets/print/도면_전체.pdf?v=${V}" target="_blank" rel="noopener">전체 도면 PDF(A3 6쪽)</a></div>
+<div class="tools"><a href="assets/plan-v2.svg?v=${V}" target="_blank" rel="noopener">새 창에서 원본 열기</a> · <a href="assets/print/A-00_기준평면도.pdf?v=${V}" target="_blank" rel="noopener">PDF 출력(A4 가로)</a> · <a href="assets/print/도면_전체.pdf?v=${V}" target="_blank" rel="noopener">전체 도면 PDF(A4 가로 12쪽)</a></div>
 <div class="plan" id="planbox"><div class="wrap"><img src="assets/plan-v2.svg?v=${V}" alt="계룡삼환 리모델링 A-00 기준평면도">${PINS.map(([z,x,y])=>`<a class="pin" href="#refs-${z}" style="left:${((x-VB[0])/VB[2]*100).toFixed(2)}%;top:${((y-VB[1])/VB[3]*100).toFixed(2)}%" title="${esc(ZONES[z])} 레퍼런스 사진 보기">${CAM}${esc(ZONES[z])} <small>${REFS.filter(r=>r.z===z).length}</small></a>`).join('')}</div></div>`;}
 function refs(){const zs=Object.keys(ZONES).filter(z=>REFS.some(r=>r.z===z));shown=REFS.filter(r=>filter==='전체'||r.z===filter);
 const by={};shown.forEach(r=>(by[r.z]=by[r.z]||[]).push(r));
