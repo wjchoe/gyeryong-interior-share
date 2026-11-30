@@ -175,6 +175,9 @@ def plan_sheet(svg, tmp, tag, plan_box, panel_box, notes_box):
         ch = AH - nh
         for i, c in enumerate(cols):
             parts.append(nest(svg, c, M + i * (cw + 6), Y0, cw, ch))
+    if not parts:                               # 옆 목록·주석이 없는 도면(L-00)은 1쪽만
+        page([nest(big, pr, M, Y0, AW, AH)], title, "도면", p1)
+        return pages
     p2 = pathlib.Path(tmp) / f"{tag}-2.pdf"
     page(parts, title, "2/2 · 목록·범례·주석", p2)
     pages.append(p2)
