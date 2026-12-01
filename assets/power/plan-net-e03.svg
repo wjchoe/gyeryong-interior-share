@@ -604,7 +604,7 @@ text{font-family:"Apple SD Gothic Neo","Noto Sans CJK KR","Noto Sans KR",sans-se
 <g id="L-switch" class="gs" data-layer="스위치(스마트 포함)" data-status="empty"></g>
 <g id="L-outlet" data-layer="콘센트·전용회로"></g>
 <g id="L-iot" class="gs" data-layer="IoT(태블릿·도어벨·센서·허브)" data-status="empty"></g>
-<g id="L-network" data-layer="통신(단자함·LAN·AP)"><path d="M83 10200 V7735 M169 10200 V7905" fill="none" stroke="#d62828" stroke-width="14"/><path d="M210 10250 H330 V9850 H6930 V8300 H7030" fill="none" stroke="#d62828" stroke-width="14" stroke-linejoin="round"/><path d="M210 10370 H440 V9960 H7040 V8470 H7030" fill="none" stroke="#d62828" stroke-width="14" stroke-linejoin="round"/><path d="M7080 8230 V4090 H4740 V3910" fill="none" stroke="#d62828" stroke-width="14" stroke-linejoin="round"/><path d="M210 10310 H385 V9905 H2800 V6300 H2810" fill="none" stroke="#d62828" stroke-width="40" stroke-linejoin="round"/><path d="M210 10310 H385 V9905 H2800 V6300 H2810" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/><g data-lan="월패드 LAN"><rect x="2810" y="6060" width="180" height="140" fill="#fff" stroke="#2c5d97" stroke-width="18"/><path d="M2855 6115h90 M2855 6155h90" stroke="#2c5d97" stroke-width="14"/></g><g data-lan="월패드 LAN"><rect x="2810" y="6230" width="180" height="140" fill="#fff" stroke="#2c5d97" stroke-width="18"/><path d="M2855 6285h90 M2855 6325h90" stroke="#2c5d97" stroke-width="14"/></g><path d="M2800 6300 V6130 H2810" fill="none" stroke="#d62828" stroke-width="14"/><text x="3070" y="6155" class="lt" style="text-anchor:start">⑤ 월패드 LAN 2구(220V 박스와 분리) ← 네트워크함 UTP 2가닥</text><path d="M2900 6060 V5800 H-90" fill="none" stroke="#d62828" stroke-width="14" stroke-linejoin="round"/><g data-device="도어벨"><rect x="-250" y="5720" width="160" height="160" rx="30" fill="#2c5d97"/><text x="-170" y="5835" class="pt">D</text></g><text x="-310" y="5830" class="lt" style="text-anchor:end">도어벨 G410(세대 밖, 현관문 아래쪽)</text><text x="-310" y="5950" class="lt" style="text-anchor:end;font-size:66px">12V — PoE → 12V 변환기는 LAN 박스 안</text><text x="3070" y="6265" class="lt" style="text-anchor:start;font-size:66px">위(2번) → 키스톤 커플러 → 도어벨 1가닥</text><text x="3070" y="6365" class="lt" style="text-anchor:start;font-size:66px">아래(1번) → 월패드 PoE 스플리터 자리(나중 태블릿)</text><path d="M210 10480 H560 V10620 H7100 V10885 H7180" fill="none" stroke="#d62828" stroke-width="40" stroke-linejoin="round"/><path d="M210 10480 H560 V10620 H7100 V10885 H7180" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/><path d="M7100 10885 V10715 H7180" fill="none" stroke="#d62828" stroke-width="14"/><g data-lan="카메라 LAN"><rect x="7180" y="10645" width="180" height="140" fill="#fff" stroke="#2c5d97" stroke-width="18"/><path d="M7225 10700h90 M7225 10740h90" stroke="#2c5d97" stroke-width="14"/></g><g data-lan="카메라 LAN"><rect x="7180" y="10815" width="180" height="140" fill="#fff" stroke="#2c5d97" stroke-width="18"/><path d="M7225 10870h90 M7225 10910h90" stroke="#2c5d97" stroke-width="14"/></g><text x="7010" y="10760" class="lt" style="text-anchor:end">⑥ 카메라 LAN 2구(거실창 · PoE, 카메라 2대) ← 네트워크함 UTP 2가닥</text><path d="M210 10430 H2470" fill="none" stroke="#d62828" stroke-width="14"/><g data-lan="센서 전원 LAN"><rect x="2470" y="10360" width="180" height="140" fill="#fff" stroke="#2c5d97" stroke-width="18"/><path d="M2515 10415h90 M2515 10455h90" stroke="#2c5d97" stroke-width="14"/></g><text x="2500" y="10880" class="lt" style="text-anchor:end;font-size:70px">⑦ 센서 전원 LAN(우측벽 · PoE → USB, 재실 센서) ↗</text><g data-device="네트워크함"><rect x="30" y="10200" width="180" height="350" fill="#2c5d97"/><text x="120.0" y="10410.0" class="pt">N</text></g><text x="520" y="10140" class="dvl" style="fill:#2c5d97;text-anchor:start;font-size:90px">① 네트워크함 · 모뎀 · PoE 스위치</text><g data-lan="서재 WAN"><rect x="30" y="7595" width="180" height="140" fill="#fff" stroke="#2c5d97" stroke-width="18"/><path d="M75 7650h90 M75 7690h90" stroke="#2c5d97" stroke-width="14"/></g><g data-lan="서재 LAN 복귀"><rect x="30" y="7765" width="180" height="140" fill="#fff" stroke="#2c5d97" stroke-width="18"/><path d="M75 7820h90 M75 7860h90" stroke="#2c5d97" stroke-width="14"/></g><g data-lan="TV 선 A"><rect x="7030" y="8230" width="180" height="140" fill="#fff" stroke="#2c5d97" stroke-width="18"/><path d="M7075 8285h90 M7075 8325h90" stroke="#2c5d97" stroke-width="14"/></g><g data-lan="TV 선 B"><rect x="7030" y="8400" width="180" height="140" fill="#fff" stroke="#2c5d97" stroke-width="18"/><path d="M7075 8455h90 M7075 8495h90" stroke="#2c5d97" stroke-width="14"/></g><g data-device="MX5300"><text x="280" y="7605" class="lt" style="text-anchor:start">② 서재 LAN 2구 · MX5300 메인</text><text x="280" y="7691" class="lt" style="text-anchor:start">위: WAN 인입</text><text x="280" y="7861" class="lt" style="text-anchor:start">아래: LAN 복귀</text></g><text x="6870" y="8240" class="lt" style="text-anchor:end">③ TV LAN 2구(TV벽 1/3)</text><text x="6870" y="8360" class="lt" style="text-anchor:end;font-size:66px">위: 선 A 통신함 스위치 → MX4200 #1 · 아래: 선 B 모뎀 → TV</text><text x="6870" y="8470" class="lt" style="text-anchor:end;font-size:66px">팬트리행은 MX4200 #1 LAN에서 인출</text><g data-lan="팬트리 LAN"><rect x="4590" y="3780" width="180" height="140" fill="#fff" stroke="#2c5d97" stroke-width="18"/><path d="M4635 3835h90 M4635 3875h90" stroke="#2c5d97" stroke-width="14"/></g><text x="4900" y="3875" class="lt" style="text-anchor:start">← ④ 팬트리 LAN 포트 · MX4200 #2(노드)</text><text x="5900" y="4280" class="lt">③에서 새 선 → TV벽 타고 위로 → 천장 → 팬트리</text><text x="4950" y="10130" class="lt" style="font-size:90px">① ⇄ ③ 2가닥: 선 A 스위치 → MX4200 #1 / 선 B 모뎀 → TV</text><g data-device="분전함"><rect x="150" y="4050" width="420" height="170" fill="#111"/><text x="360" y="4170" class="dvt" style="font-size:105px">P</text></g><text x="620" y="4185" class="dvl" style="fill:#111;text-anchor:start;font-size:80px">분전함</text></g>
+<g id="L-network" data-layer="통신(단자함·LAN·AP)"><path d="M83 10200 V7735 M169 10200 V7905" fill="none" stroke="#d62828" stroke-width="14"/><path d="M210 10250 H330 V9850 H6930 V8300 H7030" fill="none" stroke="#d62828" stroke-width="14" stroke-linejoin="round"/><path d="M210 10370 H440 V9960 H7040 V8470 H7030" fill="none" stroke="#d62828" stroke-width="14" stroke-linejoin="round"/><path d="M7080 8230 V4090 H4740 V3910" fill="none" stroke="#d62828" stroke-width="14" stroke-linejoin="round"/><path d="M210 10310 H385 V9905 H2800 V6300 H2810" fill="none" stroke="#d62828" stroke-width="40" stroke-linejoin="round"/><path d="M210 10310 H385 V9905 H2800 V6300 H2810" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/><g data-lan="월패드 LAN"><rect x="2810" y="6060" width="180" height="140" fill="#fff" stroke="#2c5d97" stroke-width="18"/><path d="M2855 6115h90 M2855 6155h90" stroke="#2c5d97" stroke-width="14"/></g><g data-lan="월패드 LAN"><rect x="2810" y="6230" width="180" height="140" fill="#fff" stroke="#2c5d97" stroke-width="18"/><path d="M2855 6285h90 M2855 6325h90" stroke="#2c5d97" stroke-width="14"/></g><path d="M2800 6300 V6130 H2810" fill="none" stroke="#d62828" stroke-width="14"/><text x="3070" y="6155" class="lt" style="text-anchor:start">⑤ 월패드 LAN 2구(220V 박스와 분리) ← 네트워크함 UTP 2가닥</text><path d="M2900 6060 V5800 H-90" fill="none" stroke="#d62828" stroke-width="14" stroke-linejoin="round"/><g data-device="도어벨"><rect x="-250" y="5720" width="160" height="160" rx="30" fill="#2c5d97"/><text x="-170" y="5835" class="pt">D</text></g><text x="-310" y="5830" class="lt" style="text-anchor:end">도어벨 G410(세대 밖, 현관문 아래쪽)</text><text x="-310" y="5950" class="lt" style="text-anchor:end;font-size:66px">12V — PoE → 12V 변환기는 LAN 박스 안</text><text x="3070" y="6265" class="lt" style="text-anchor:start;font-size:66px">위(2번) → 키스톤 커플러 → 도어벨 1가닥</text><text x="3070" y="6365" class="lt" style="text-anchor:start;font-size:66px">아래(1번) → 월패드 PoE 스플리터 자리(나중 태블릿)</text><g data-link="ISP 인입"><path d="M2890 6635 H2710 V9770 H270 V10200 H210" fill="none" stroke="#006c69" stroke-width="22" stroke-dasharray="65 35" stroke-linejoin="round"/><circle cx="2890" cy="6635" r="48" fill="#fff" stroke="#006c69" stroke-width="22"/></g><text x="3010" y="6660" class="lt" style="fill:#006c69;text-anchor:start">⑧ 월패드함 인터넷 인입 → 네트워크함 모뎀 (경로 개략)</text><path d="M210 10480 H560 V10620 H7100 V10885 H7180" fill="none" stroke="#d62828" stroke-width="40" stroke-linejoin="round"/><path d="M210 10480 H560 V10620 H7100 V10885 H7180" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/><path d="M7100 10885 V10715 H7180" fill="none" stroke="#d62828" stroke-width="14"/><g data-lan="카메라 LAN"><rect x="7180" y="10645" width="180" height="140" fill="#fff" stroke="#2c5d97" stroke-width="18"/><path d="M7225 10700h90 M7225 10740h90" stroke="#2c5d97" stroke-width="14"/></g><g data-lan="카메라 LAN"><rect x="7180" y="10815" width="180" height="140" fill="#fff" stroke="#2c5d97" stroke-width="18"/><path d="M7225 10870h90 M7225 10910h90" stroke="#2c5d97" stroke-width="14"/></g><text x="7010" y="10760" class="lt" style="text-anchor:end">⑥ 카메라 LAN 2구(거실창 · PoE, 카메라 2대) ← 네트워크함 UTP 2가닥</text><path d="M210 10430 H2470" fill="none" stroke="#d62828" stroke-width="14"/><g data-lan="센서 전원 LAN"><rect x="2470" y="10360" width="180" height="140" fill="#fff" stroke="#2c5d97" stroke-width="18"/><path d="M2515 10415h90 M2515 10455h90" stroke="#2c5d97" stroke-width="14"/></g><text x="2500" y="10880" class="lt" style="text-anchor:end;font-size:70px">⑦ 센서 전원 LAN(우측벽 · PoE → USB, 재실 센서) ↗</text><g data-device="네트워크함"><rect x="30" y="10200" width="180" height="350" fill="#2c5d97"/><text x="120.0" y="10410.0" class="pt">N</text></g><text x="520" y="10140" class="dvl" style="fill:#2c5d97;text-anchor:start;font-size:90px">① 네트워크함 · 모뎀 · PoE 스위치</text><g data-lan="서재 WAN"><rect x="30" y="7595" width="180" height="140" fill="#fff" stroke="#2c5d97" stroke-width="18"/><path d="M75 7650h90 M75 7690h90" stroke="#2c5d97" stroke-width="14"/></g><g data-lan="서재 LAN 복귀"><rect x="30" y="7765" width="180" height="140" fill="#fff" stroke="#2c5d97" stroke-width="18"/><path d="M75 7820h90 M75 7860h90" stroke="#2c5d97" stroke-width="14"/></g><g data-lan="TV 선 A"><rect x="7030" y="8230" width="180" height="140" fill="#fff" stroke="#2c5d97" stroke-width="18"/><path d="M7075 8285h90 M7075 8325h90" stroke="#2c5d97" stroke-width="14"/></g><g data-lan="TV 선 B"><rect x="7030" y="8400" width="180" height="140" fill="#fff" stroke="#2c5d97" stroke-width="18"/><path d="M7075 8455h90 M7075 8495h90" stroke="#2c5d97" stroke-width="14"/></g><g data-device="MX5300"><text x="280" y="7605" class="lt" style="text-anchor:start">② 서재 LAN 2구 · MX5300 메인</text><text x="280" y="7691" class="lt" style="text-anchor:start">위: WAN 인입</text><text x="280" y="7861" class="lt" style="text-anchor:start">아래: LAN 복귀</text></g><text x="6870" y="8240" class="lt" style="text-anchor:end">③ TV LAN 2구(TV벽 1/3)</text><text x="6870" y="8360" class="lt" style="text-anchor:end;font-size:66px">위: 선 A 통신함 스위치 → MX4200 #1 · 아래: 선 B 모뎀 → TV</text><text x="6870" y="8470" class="lt" style="text-anchor:end;font-size:66px">팬트리행은 MX4200 #1 LAN에서 인출</text><g data-lan="팬트리 LAN"><rect x="4590" y="3780" width="180" height="140" fill="#fff" stroke="#2c5d97" stroke-width="18"/><path d="M4635 3835h90 M4635 3875h90" stroke="#2c5d97" stroke-width="14"/></g><text x="4900" y="3875" class="lt" style="text-anchor:start">← ④ 팬트리 LAN 포트 · MX4200 #2(노드)</text><text x="5900" y="4280" class="lt">③에서 새 선 → TV벽 타고 위로 → 천장 → 팬트리</text><text x="4950" y="10130" class="lt" style="font-size:90px">① ⇄ ③ 2가닥: 선 A 스위치 → MX4200 #1 / 선 B 모뎀 → TV</text><g data-device="분전함"><rect x="150" y="4050" width="420" height="170" fill="#111"/><text x="360" y="4170" class="dvt" style="font-size:105px">P</text></g><text x="620" y="4185" class="dvl" style="fill:#111;text-anchor:start;font-size:80px">분전함</text></g>
 <g id="L-hvac" class="gs" data-layer="시스템에어컨(실내기·배관·드레인)" data-status="empty"></g>
 <g id="L-heating" class="gs" data-layer="난방(분배기·회로 구역)" data-status="empty"></g>
 <g id="L-water" class="gs" data-layer="급수·급탕 접속점" data-status="empty"></g>
@@ -615,65 +615,72 @@ text{font-family:"Apple SD Gothic Neo","Noto Sans CJK KR","Noto Sans KR",sans-se
 <g id="L-sheet" data-layer="콘센트표·범례">
 <text x="14200" y="-1500" class="h2">통신 구성 (2026-12-01)</text>
 <text x="14200" y="-1150" class="tb" font-weight="800">■ 통신</text>
-<text x="14350" y="-975" class="tb">① 네트워크함: I-서재 확장부 왼쪽벽 · 모뎀과 PoE 스위치. 서재에서</text>
-<text x="14350" y="-810" class="tb">돌아온 LAN을 스위치에 연결해 선 A와 PoE 회선에 분기.</text>
-<text x="14350" y="-645" class="tb">② 서재 LAN 2구: 서재 왼쪽벽 중앙 · 통신함과 UTP 2가닥. 위는</text>
-<text x="14350" y="-480" class="tb">모뎀 → 서재 MX5300 WAN, 아래는 MX5300 LAN → 통신함</text>
-<text x="14350" y="-315" class="tb">스위치 복귀. 양 끝 WAN/LAN 라벨 부착. 서재 HA 미니 PC는</text>
-<text x="14350" y="-150" class="tb">MX5300 LAN에 직결.</text>
-<text x="14350" y="15" class="tb">③ TV LAN 2구: 네트워크함 → 서재 확장부 → 거실 확장부 → 거실</text>
-<text x="14350" y="180" class="tb">TV벽 1/3 지점(확장부 쪽). 선 A 통신함 스위치 → MX4200</text>
-<text x="14350" y="345" class="tb">#1(인터넷 포트) / 선 B 모뎀 LAN → TV(모뎀 대역). 팬트리행은</text>
-<text x="14350" y="510" class="tb">MX4200 #1 LAN에 연결.</text>
-<text x="14350" y="675" class="tb">④ 팬트리 LAN: MX4200 #1 LAN → TV벽 타고 위로 → 천장 →</text>
-<text x="14350" y="840" class="tb">팬트리 LAN 포트 → MX4200 #2(노드, 유선 백홀)</text>
-<text x="14350" y="1005" class="tb">⑦ 센서 전원 LAN: 네트워크함 PoE 스위치 → I-서재 확장부 우측벽</text>
-<text x="14350" y="1170" class="tb">1구. PoE → USB 변환기로 확장부 재실 센서(P2) 전원(콘센트 없이)</text>
-<text x="14350" y="1335" class="tb">⑥ 카메라 LAN 2구: 네트워크함 PoE 스위치 → 서재 확장부 → 거실</text>
-<text x="14350" y="1500" class="tb">확장부(창 쪽) → 거실창 카메라 자리(TD01 옆), UTP 2가닥(카메라</text>
-<text x="14350" y="1665" class="tb">2대, 실내 창가 설치). 220V 콘센트 없음 — 카메라는 PoE로 전원·통신</text>
-<text x="14350" y="1830" class="tb">⑤ 월패드 LAN 박스: 네트워크함 → 서재 확장부 → 서재·거실 사이 벽</text>
-<text x="14350" y="1995" class="tb">타고 위로 → 월패널 옆 LAN 박스, UTP 2가닥(이중선). 1번 =</text>
-<text x="14350" y="2160" class="tb">월패드 PoE 스플리터 자리(나중 태블릿) · 2번 = 키스톤 커플러 →</text>
-<text x="14350" y="2325" class="tb">UTP 1가닥 → 현관문 밖 도어벨. 지금 G410은 PoE → 12V</text>
-<text x="14350" y="2490" class="tb">변환기를 박스 안에, PoE 도어벨로 바꾸면 변환기만 제거. 카메라 대비 빈</text>
-<text x="14350" y="2655" class="tb">CD관 1.</text>
-<text x="14350" y="2820" class="tb">⑤~⑦ PoE 5가닥을 모두 쓸 때는 LAN 복귀·TV 선 A 포함 스위치</text>
-<text x="14350" y="2985" class="tb">포트 7개 이상(그중 PoE 5개)이 필요.</text>
-<path class="rule" d="M14200 3270H19500"/>
-<text x="14200" y="3600" class="h2">범례</text>
-<rect x="14330" y="3805" width="180" height="140" fill="#fff" stroke="#2c5d97" stroke-width="18"/><text x="14800" y="3920" class="tb">LAN 포트</text>
-<rect x="14330" y="4120" width="180" height="150" fill="#2c5d97"/><text x="14420" y="4230" class="pt">N</text><text x="14800" y="4240" class="tb">네트워크함</text>
-<path d="M14220 4515H14620" stroke="#d62828" stroke-width="30"/><text x="14800" y="4560" class="tb">이더넷 선 — 서재 2가닥 · TV 2가닥 · TV → 팬트리 1가닥</text>
-<path class="rule" d="M14200 5080H19500"/>
-<text x="14200" y="5410" class="h2">구성도(개략, 축척 없음)</text>
-<rect x="14200" y="5660" width="5300" height="830" rx="50" fill="#f4f8fc" stroke="#2c5d97" stroke-width="12" stroke-dasharray="50 30"/>
-<text x="14260" y="5770" class="tb" style="font-size:90px;fill:#2c5d97">① 네트워크함</text>
-<rect x="14200" y="6860" width="5300" height="800" rx="50" fill="#f4f8fc" stroke="#2c5d97" stroke-width="12" stroke-dasharray="50 30"/>
-<text x="14260" y="6970" class="tb" style="font-size:90px;fill:#2c5d97">② 서재</text>
-<rect x="14200" y="8060" width="5300" height="860" rx="50" fill="#f4f8fc" stroke="#2c5d97" stroke-width="12" stroke-dasharray="50 30"/>
-<text x="14260" y="8170" class="tb" style="font-size:90px;fill:#2c5d97">③ TV 쪽</text>
-<rect x="14200" y="9300" width="5300" height="760" rx="50" fill="#f4f8fc" stroke="#2c5d97" stroke-width="12" stroke-dasharray="50 30"/>
-<text x="14260" y="9410" class="tb" style="font-size:90px;fill:#2c5d97">④ 팬트리</text>
-<rect x="14350" y="5860" width="1500" height="400" rx="40" fill="#fff" stroke="#2c5d97" stroke-width="18"/><text x="15100.0" y="6098.0" class="tb" style="text-anchor:middle;font-weight:800;fill:#2c5d97">모뎀</text>
-<rect x="17850" y="5860" width="1500" height="400" rx="40" fill="#fff" stroke="#2c5d97" stroke-width="18"/><text x="18600.0" y="6098.0" class="tb" style="text-anchor:middle;font-weight:800;fill:#2c5d97">PoE 스위치</text>
-<rect x="15950" y="7060" width="1800" height="400" rx="40" fill="#fff" stroke="#2c5d97" stroke-width="18"/><text x="16850.0" y="7298.0" class="tb" style="text-anchor:middle;font-weight:800;fill:#2c5d97">MX5300 메인</text>
-<rect x="14450" y="8260" width="1500" height="400" rx="40" fill="#fff" stroke="#2c5d97" stroke-width="18"/><text x="15200.0" y="8498.0" class="tb" style="text-anchor:middle;font-weight:800;fill:#2c5d97">TV</text>
-<rect x="17500" y="8260" width="1750" height="400" rx="40" fill="#fff" stroke="#2c5d97" stroke-width="18"/><text x="18375.0" y="8498.0" class="tb" style="text-anchor:middle;font-weight:800;fill:#2c5d97">MX4200 #1</text>
-<rect x="17500" y="9500" width="1750" height="400" rx="40" fill="#fff" stroke="#2c5d97" stroke-width="18"/><text x="18375.0" y="9738.0" class="tb" style="text-anchor:middle;font-weight:800;fill:#2c5d97">MX4200 #2</text>
-<path d="M15100 6260V7260H15950 M17750 7260H18400V6260 M19350 6060H19430V8460H19250 M14640 6260V8260 M18375 8660V9500" fill="none" stroke="#2c5d97" stroke-width="22"/>
-<text x="15190" y="6740" class="tb" style="font-size:80px;fill:#2c5d97">WAN 인입 ↓</text>
-<text x="18460" y="6740" class="tb" style="font-size:80px;fill:#2c5d97">LAN 복귀 ↑</text>
-<text x="14641" y="7960" class="tb" style="font-size:80px;fill:#2c5d97">선 B → TV</text>
-<text x="18610" y="7960" class="tb" style="font-size:80px;fill:#2c5d97">선 A → #1</text>
-<text x="18445" y="9140" class="tb" style="font-size:80px;fill:#2c5d97">LAN → 팬트리</text>
-<text x="16200" y="7600" class="tb" style="font-size:80px;fill:#2c5d97">HA 미니 PC → MX5300 LAN</text>
-<text x="17100" y="6415" class="tb" style="font-size:80px;fill:#2c5d97">PoE → ⑤ 월패드 2 · ⑥ 카메라 2 · ⑦ 센서 1</text>
+<text x="14350" y="-975" class="tb">⑧ 통신사 인터넷 인입: 기존 월패드함 → I-서재 확장부 네트워크함의 모뎀.</text>
+<text x="14350" y="-810" class="tb">⑤ PoE용 2가닥과 별도. 선종·배관 경로는 현장 확인.</text>
+<text x="14350" y="-645" class="tb">① 네트워크함: I-서재 확장부 왼쪽벽 · 모뎀과 PoE 스위치. 모뎀의</text>
+<text x="14350" y="-480" class="tb">LAN 두 포트로 TV와 MX5300에 각각 연결. 서재에서 돌아온 LAN은</text>
+<text x="14350" y="-315" class="tb">스위치에서 선 A와 PoE 회선으로 분기.</text>
+<text x="14350" y="-150" class="tb">② 서재 LAN 2구: 서재 왼쪽벽 중앙 · 통신함과 UTP 2가닥. 위는</text>
+<text x="14350" y="15" class="tb">모뎀 → 서재 MX5300 WAN, 아래는 MX5300 LAN → 통신함</text>
+<text x="14350" y="180" class="tb">스위치 복귀. 양 끝 WAN/LAN 라벨 부착. 서재 HA 미니 PC는</text>
+<text x="14350" y="345" class="tb">MX5300 LAN에 직결.</text>
+<text x="14350" y="510" class="tb">③ TV LAN 2구: 네트워크함 → 서재 확장부 → 거실 확장부 → 거실</text>
+<text x="14350" y="675" class="tb">TV벽 1/3 지점(확장부 쪽). 선 A 통신함 스위치 → MX4200</text>
+<text x="14350" y="840" class="tb">#1(인터넷 포트) / 선 B 모뎀 LAN → TV(모뎀 대역). 팬트리행은</text>
+<text x="14350" y="1005" class="tb">MX4200 #1 LAN에 연결.</text>
+<text x="14350" y="1170" class="tb">④ 팬트리 LAN: MX4200 #1 LAN → TV벽 타고 위로 → 천장 →</text>
+<text x="14350" y="1335" class="tb">팬트리 LAN 포트 → MX4200 #2(노드, 유선 백홀)</text>
+<text x="14350" y="1500" class="tb">⑦ 센서 전원 LAN: 네트워크함 PoE 스위치 → I-서재 확장부 우측벽</text>
+<text x="14350" y="1665" class="tb">1구. PoE → USB 변환기로 확장부 재실 센서(P2) 전원(콘센트 없이)</text>
+<text x="14350" y="1830" class="tb">⑥ 카메라 LAN 2구: 네트워크함 PoE 스위치 → 서재 확장부 → 거실</text>
+<text x="14350" y="1995" class="tb">확장부(창 쪽) → 거실창 카메라 자리(TD01 옆), UTP 2가닥(카메라</text>
+<text x="14350" y="2160" class="tb">2대, 실내 창가 설치). 220V 콘센트 없음 — 카메라는 PoE로 전원·통신</text>
+<text x="14350" y="2325" class="tb">⑤ 월패드 LAN 박스: 네트워크함 → 서재 확장부 → 서재·거실 사이 벽</text>
+<text x="14350" y="2490" class="tb">타고 위로 → 월패널 옆 LAN 박스, UTP 2가닥(이중선). 1번 =</text>
+<text x="14350" y="2655" class="tb">월패드 PoE 스플리터 자리(나중 태블릿) · 2번 = 키스톤 커플러 →</text>
+<text x="14350" y="2820" class="tb">UTP 1가닥 → 현관문 밖 도어벨. 지금 G410은 PoE → 12V</text>
+<text x="14350" y="2985" class="tb">변환기를 박스 안에, PoE 도어벨로 바꾸면 변환기만 제거. 카메라 대비 빈</text>
+<text x="14350" y="3150" class="tb">CD관 1.</text>
+<text x="14350" y="3315" class="tb">⑤~⑦ PoE 5가닥을 모두 쓸 때는 LAN 복귀·TV 선 A 포함 스위치</text>
+<text x="14350" y="3480" class="tb">포트 7개 이상(그중 PoE 5개)이 필요.</text>
+<path class="rule" d="M14200 3765H19500"/>
+<text x="14200" y="4095" class="h2">범례</text>
+<rect x="14330" y="4300" width="180" height="140" fill="#fff" stroke="#2c5d97" stroke-width="18"/><text x="14800" y="4415" class="tb">LAN 포트</text>
+<rect x="14330" y="4615" width="180" height="150" fill="#2c5d97"/><text x="14420" y="4725" class="pt">N</text><text x="14800" y="4735" class="tb">네트워크함</text>
+<path d="M14220 5010H14620" stroke="#d62828" stroke-width="30"/><text x="14800" y="5055" class="tb">이더넷 선 — 서재 2가닥 · TV 2가닥 · TV → 팬트리 1가닥</text>
+<path d="M14220 5330H14620" stroke="#006c69" stroke-width="30" stroke-dasharray="65 35"/><text x="14800" y="5375" class="tb">⑧ 인터넷 인입 — 월패드함 → 모뎀 (현장 경로 확인)</text>
+<path class="rule" d="M14200 5895H19500"/>
+<text x="14200" y="6225" class="h2">구성도(개략, 축척 없음)</text>
+<rect x="14350" y="6475" width="2750" height="400" rx="40" fill="#fff" stroke="#006c69" stroke-width="18"/><text x="15725.0" y="6713.0" class="tb" style="text-anchor:middle;font-weight:800;fill:#006c69">⑧ 월패드함 · 통신사 인입</text>
+<rect x="14200" y="7175" width="5300" height="830" rx="50" fill="#f4f8fc" stroke="#2c5d97" stroke-width="12" stroke-dasharray="50 30"/>
+<text x="14260" y="7285" class="tb" style="font-size:90px;fill:#2c5d97">① 네트워크함</text>
+<rect x="14200" y="8375" width="5300" height="800" rx="50" fill="#f4f8fc" stroke="#2c5d97" stroke-width="12" stroke-dasharray="50 30"/>
+<text x="14260" y="8485" class="tb" style="font-size:90px;fill:#2c5d97">② 서재</text>
+<rect x="14200" y="9575" width="5300" height="860" rx="50" fill="#f4f8fc" stroke="#2c5d97" stroke-width="12" stroke-dasharray="50 30"/>
+<text x="14260" y="9685" class="tb" style="font-size:90px;fill:#2c5d97">③ TV 쪽</text>
+<rect x="14200" y="10815" width="5300" height="760" rx="50" fill="#f4f8fc" stroke="#2c5d97" stroke-width="12" stroke-dasharray="50 30"/>
+<text x="14260" y="10925" class="tb" style="font-size:90px;fill:#2c5d97">④ 팬트리</text>
+<rect x="14350" y="7375" width="1500" height="400" rx="40" fill="#fff" stroke="#2c5d97" stroke-width="18"/><text x="15100.0" y="7613.0" class="tb" style="text-anchor:middle;font-weight:800;fill:#2c5d97">모뎀</text>
+<rect x="17850" y="7375" width="1500" height="400" rx="40" fill="#fff" stroke="#2c5d97" stroke-width="18"/><text x="18600.0" y="7613.0" class="tb" style="text-anchor:middle;font-weight:800;fill:#2c5d97">PoE 스위치</text>
+<rect x="15950" y="8575" width="1800" height="400" rx="40" fill="#fff" stroke="#2c5d97" stroke-width="18"/><text x="16850.0" y="8813.0" class="tb" style="text-anchor:middle;font-weight:800;fill:#2c5d97">MX5300 메인</text>
+<rect x="14450" y="9775" width="1500" height="400" rx="40" fill="#fff" stroke="#2c5d97" stroke-width="18"/><text x="15200.0" y="10013.0" class="tb" style="text-anchor:middle;font-weight:800;fill:#2c5d97">TV</text>
+<rect x="17500" y="9775" width="1750" height="400" rx="40" fill="#fff" stroke="#2c5d97" stroke-width="18"/><text x="18375.0" y="10013.0" class="tb" style="text-anchor:middle;font-weight:800;fill:#2c5d97">MX4200 #1</text>
+<rect x="17500" y="11015" width="1750" height="400" rx="40" fill="#fff" stroke="#2c5d97" stroke-width="18"/><text x="18375.0" y="11253.0" class="tb" style="text-anchor:middle;font-weight:800;fill:#2c5d97">MX4200 #2</text>
+<path d="M15100 7775V8775H15950 M17750 8775H18400V7775 M19350 7575H19430V9975H19250 M14640 7775V9775 M18375 10175V11015" fill="none" stroke="#2c5d97" stroke-width="22"/>
+<path d="M15100 6875V7375 m-60 -65 l60 65 60 -65" fill="none" stroke="#006c69" stroke-width="22"/>
+<text x="15190" y="8255" class="tb" style="font-size:80px;fill:#2c5d97">WAN 인입 ↓</text>
+<text x="18460" y="8255" class="tb" style="font-size:80px;fill:#2c5d97">LAN 복귀 ↑</text>
+<text x="14641" y="9475" class="tb" style="font-size:80px;fill:#2c5d97">선 B → TV</text>
+<text x="18610" y="9475" class="tb" style="font-size:80px;fill:#2c5d97">선 A → #1</text>
+<text x="18445" y="10655" class="tb" style="font-size:80px;fill:#2c5d97">LAN → 팬트리</text>
+<text x="16200" y="9115" class="tb" style="font-size:80px;fill:#2c5d97">HA 미니 PC → MX5300 LAN</text>
+<text x="17100" y="7930" class="tb" style="font-size:80px;fill:#2c5d97">PoE → ⑤ 월패드 2 · ⑥ 카메라 2 · ⑦ 센서 1</text>
 </g>
 <g id="L-notes">
 <text x="-2700" y="13050" class="note" style="font-size:130px">1. 서재 MX5300은 ② LAN 2구 옆. 통신함 ↔ 서재 UTP 2가닥은 모뎀 → WAN 인입, MX5300 LAN → 통신함 스위치 복귀. 양 끝 라벨 부착.</text>
 <text x="-2700" y="13270" class="note" style="font-size:130px">2. TV벽 선 A는 통신함 스위치 → MX4200 #1, #1 LAN → 팬트리 MX4200 #2. 선 B는 모뎀 LAN → TV.</text>
-<text x="-2700" y="13490" class="note" style="font-size:130px">3. 월패드 2가닥 중 1번은 태블릿용 예비, 2번은 8핀 PoE 키스톤 커플러 → 현관 도어벨. 카메라 대비 빈 CD관 유지.</text>
-<text x="-2700" y="13710" class="note" style="font-size:130px">4. 선 경로와 서재 공유기 위치는 개략. 배관·타공 전 현장 확인. 콘센트는 E-02, 조명·제어는 E-01.</text>
+<text x="-2700" y="13490" class="note" style="font-size:130px">3. 통신사 인입은 월패드함에서 통신함 모뎀으로. ⑤ 월패드 PoE 2가닥과 별도. 인입 선종·경로와 모뎀 LAN 2포트 사용은 현장 확인.</text>
+<text x="-2700" y="13710" class="note" style="font-size:130px">4. ⑤의 1번은 태블릿용 예비, 2번은 8핀 PoE 키스톤 커플러 → 현관 도어벨. 카메라 대비 빈 CD관 유지.</text>
+<text x="-2700" y="13930" class="note" style="font-size:130px">5. 선 경로와 서재 공유기 위치는 개략. 배관·타공 전 현장 확인. 콘센트는 E-02, 조명·제어는 E-01.</text>
 </g>
 </svg>
