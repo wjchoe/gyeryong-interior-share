@@ -88,7 +88,7 @@ JS = r"""
                               y0: u.ay + (u.b.y0 - u.ay) * u.k + dy, y1: u.ay + (u.b.y1 - u.ay) * u.k + dy});
   const hit = (a, b, m) => a.x0 < b.x1 + m && b.x0 < a.x1 + m && a.y0 < b.y1 + m && b.y0 < a.y1 + m;
   const inside = (a) => a.x0 >= bounds[0] && a.x1 <= bounds[2] && a.y0 >= bounds[1] && a.y1 <= bounds[3];
-  units.sort((a, b) => (a.minor - b.minor) || b.big - a.big || (b.b.x1 - b.b.x0) - (a.b.x1 - a.b.x0));
+  units.sort((a, b) => (a.minor - b.minor) || (b.shapes.length > 0) - (a.shapes.length > 0) || b.big - a.big || (b.b.x1 - b.b.x0) - (a.b.x1 - a.b.x0));
   const placed = []; const conflicts = []; const leaders = []; const hidden = [];
   const inUnit = new Set(); units.forEach(u => u.shapes.forEach(s => inUnit.add(s.s)));
   for (const c of svg.querySelectorAll('circle, rect, g[data-outlet], g[data-dev]')) {          // 콘센트·센서 같은 작은 기호는 가리지 않게
