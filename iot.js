@@ -75,8 +75,10 @@ H-옷방: 분전함 전등2 220V → H2 2버튼·2채널 (입구 옆, 문 없음
                      └── 4번: 무선 → M3 → 안방 ch3 (화장대 등(미확정))
 
 재실 센서 ──무선──▶ M3 ──▶ 조명·환풍기 자동화(예정)</pre></details>
-<details open style="margin:.6rem 0"><summary style="font-weight:600;cursor:pointer">현관 (E1) · 발코니 (B1·B2)</summary><pre style="white-space:pre;overflow-x:auto;font-size:13px;line-height:1.55;background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:12px 14px;margin:.4rem 0 0">현관: 분전함 전등1 220V 상시 → 현관 센서등(센서 내장형) — 벽 스위치 없음, 감지 점등·지연 소등
-현관 일괄 스위치(남쪽 벽 중문 옆): Sonoff ZBM5 1구 · 릴레이 분리 — 누르면 HA가 전체 소등 (등 연결 없음)
+<details open style="margin:.6rem 0"><summary style="font-weight:600;cursor:pointer">현관 (E1 · 신발장 라인등) · 발코니 (B1·B2)</summary><pre style="white-space:pre;overflow-x:auto;font-size:13px;line-height:1.55;background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:12px 14px;margin:.4rem 0 0">현관: 분전함 전등1 220V → 현관 일괄 스위치(남쪽 벽 중문 옆): Sonoff ZBM5 1구
+                └── 릴레이: 유선 → 현관등 + 신발장 하부 간접 라인등(약 1.2m, 바닥 비춤)
+  · 현관 재실 센서(천장, 상시 전원) ──무선──▶ HA ──▶ 릴레이 자동 점등·지연 소등
+  · 버튼 = HA 일괄 소등 모드 — 전원 차단 아님. 집 전체 IoT 조명을 끄고, 센서 자동 점등도 멈춤
 
 발코니: 분전함 220V → Sonoff ZBM5 1구
                 └── 1번: 유선 → 발코니등 (창고 안 등 없음)

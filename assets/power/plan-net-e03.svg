@@ -613,7 +613,7 @@ text{font-family:"Apple SD Gothic Neo","Noto Sans CJK KR","Noto Sans KR",sans-se
 <g id="L-check" class="gs" data-layer="현장 확인점" data-status="empty">
 </g>
 <g id="L-sheet" data-layer="콘센트표·범례">
-<text x="14200" y="-1500" class="h2">통신 구성 (2026-12-01)</text>
+<text x="14200" y="-1500" class="h2">통신 구성 </text>
 <text x="14200" y="-1150" class="tb" font-weight="800">■ 통신</text>
 <text x="14350" y="-975" class="tb">⑧ 통신사 인터넷 인입: 기존 월패드함 → I-서재 확장부 네트워크함의 모뎀.</text>
 <text x="14350" y="-810" class="tb">⑤ PoE용 2가닥과 별도. 선종·배관 경로는 현장 확인.</text>
