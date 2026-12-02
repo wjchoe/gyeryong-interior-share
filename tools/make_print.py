@@ -11,8 +11,8 @@ import print_a4 as P
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SHEETS = [
     ("A-00_기준평면도.pdf", "plan-v2.svg", "plan"),
-    ("E-02_전원콘센트.pdf", "power/plan-power-e02.svg", "plan"),
-    ("E-03_네트워크.pdf", "power/plan-net-e03.svg", "plan"),
+    ("E-02_전원콘센트.pdf", "power/plan-power-e02.svg", "plan-tight"),
+    ("E-03_네트워크.pdf", "power/plan-net-e03.svg", "plan-tight"),
     ("E-04-2_조명배선평면도.pdf", "iot/plan-wiring-plan-e04b.svg", "e04b"),
     ("E-04_조명배선계통도.pdf", "iot/plan-wiring-e04.svg", "e04"),
 ]

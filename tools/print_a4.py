@@ -11,7 +11,18 @@ import numpy as np
 from PIL import Image
 
 PW, PH, M, TOP = 297.0, 210.0, 5.0, 8.0     # 쪽(mm) · 여백 · 제목 띠
-FS = 1.18                                    # 1쪽 도면 글씨 배율
+FS = 1.18                                    # (예전) 1쪽 도면 글씨 배율
+MIN_MM = 1.9                                 # 1쪽 도면 가장 작은 글씨 — 종이 위 높이(mm), 2026-12-02 키움
+LAST = {}                                    # 도면별 확대 결과(옮긴 수·못 피한 겹침) — 확인용
+
+
+def big_text(svg, region, tag):
+    """1쪽 도면 글씨 키우기 + 겹침 피하기(enlarge_text) — 종이 위 MIN_MM 이상."""
+    from enlarge_text import enlarge
+    k = min(AW / region[2], AH / region[3])      # mm / 도면 단위
+    r = enlarge(svg, region, MIN_MM / k)
+    LAST[tag] = {"units": r["n"], "moved": r["moved"], "conflicts": r["conflicts"], "hidden": r["hidden"]}
+    return r["svg"]
 
 
 def vbox(svg):
@@ -136,13 +147,24 @@ AW, AH = PW - 2 * M, PH - 2 * M - TOP        # 도면 칸
 Y0 = M + TOP
 
 
-def plan_sheet(svg, tmp, tag, plan_box, panel_box, notes_box):
+def strip_dims(svg):
+    """도면 바깥 치수·축선 표시 빼기(1쪽을 더 크게) — 치수 묶음(L-dim)·축선 묶음(L-grid) 통째로."""
+    for gid in ("L-dim", "L-grid"):
+        i = svg.find(f'<g id="{gid}"')
+        if i >= 0:
+            svg = svg[:i] + svg[svg.index("</g>", i) + 4:]
+    return svg
+
+
+def plan_sheet(svg, tmp, tag, plan_box, panel_box, notes_box, tight=False):
     ink = Ink(svg)
     title = title_of(svg)
     pages = []
-    # 1쪽: 도면만(글씨 크게)
-    big = scale_fonts(svg, FS)
-    pr = ink.bbox(*plan_box, pad=150) or plan_box
+    # 1쪽: 도면만(글씨 크게) — tight면 바깥 치수·축선 빼고 벽·기호·글씨만 쪽 가득
+    src1 = strip_dims(svg) if tight else svg
+    pr = (Ink(src1).bbox(*plan_box, pad=100) if tight else ink.bbox(*plan_box, pad=150)) or plan_box
+    pr = (pr[0] - 150, pr[1] - 150, pr[2] + 300, pr[3] + 300)   # 키운 글씨 들어갈 여유
+    big = big_text(src1, pr, tag)
     p1 = pathlib.Path(tmp) / f"{tag}-1.pdf"
     page([nest(big, pr, M, Y0, AW, AH)], title, "1/2 · 도면 (목록·범례·주석은 2쪽)", p1)
     pages.append(p1)
@@ -193,7 +215,8 @@ def e04b_sheet(svg, tmp, tag):
     pr = ink.bbox(x, cut, x + w, y + h, pad=150)
     lg = ink.bbox(x, y, x + w, cut, pad=40)
     p1 = pathlib.Path(tmp) / f"{tag}-1.pdf"
-    page([nest(scale_fonts(svg, FS), pr, M, Y0, AW, AH)], title, "1/2 · 배선 평면 (범례·설명은 2쪽)", p1)
+    pr = (pr[0] - 150, pr[1] + 60, pr[2] + 300, pr[3] + 90)   # 위쪽은 범례와 붙어 있어 넓히지 않음
+    page([nest(big_text(svg, pr, tag), pr, M, Y0, AW, AH)], title, "1/2 · 배선 평면 (범례·설명은 2쪽)", p1)
     p2 = pathlib.Path(tmp) / f"{tag}-2.pdf"
     page([nest(svg, lg, M, Y0, AW, AH)], title, "2/2 · 범례·설명", p2)
     return [p1, p2]
@@ -214,7 +237,7 @@ def e04_sheet(svg, tmp, tag):
     return out
 
 
-PLAN_BOX = (-2500, -2300, 12950, 12550)     # 평면·치수·축선(옆 목록 제외)
+PLAN_BOX = (-2500, -2300, 13600, 12550)     # 평면·치수·축선(옆 목록 제외)
 PANEL_BOX = (13700, -3300, 19600, 12450)    # 오른쪽 목록·범례
 NOTES_BOX = (-3000, 12850, 19600, 14300)    # 위쪽 경계는 왼쪽 띠로 다시 찾음    # 아래 주석
 
@@ -227,8 +250,8 @@ def build(sheets, src_root, out_dir, sets):
         for name, src, kind in sheets:
             svg = (src_root / src).read_text(encoding="utf-8")
             tag = src.replace("/", "_")
-            if kind == "plan":
-                pages = plan_sheet(svg, tmp, tag, PLAN_BOX, PANEL_BOX, NOTES_BOX)
+            if kind in ("plan", "plan-tight"):
+                pages = plan_sheet(svg, tmp, tag, PLAN_BOX, PANEL_BOX, NOTES_BOX, tight=kind == "plan-tight")
             elif kind == "e04b":
                 pages = e04b_sheet(svg, tmp, tag)
             else:
