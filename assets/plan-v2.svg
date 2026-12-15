@@ -315,7 +315,7 @@ text{font-family:"Apple SD Gothic Neo","Noto Sans CJK KR","Noto Sans KR",sans-se
 <rect class="fix" x="10200" y="4800" width="500" height="560" rx="70"/><ellipse class="fix-l" cx="10450" cy="5080" rx="180" ry="200"/>
 <rect x="10590" y="4080" width="120" height="580" fill="none" stroke="#555" stroke-width="12" stroke-dasharray="40 25"/><text x="10520" y="4000" class="room-c" style="font-size:60px;text-anchor:end">선반(변기 위)</text>
 </g>
-<g id="L-kitchen" data-layer="주방 계획(1안 ㄷ자,)">
+<g id="L-kitchen" data-layer="주방 계획(1안 ㄷ자, )">
 <rect x="4850" y="50" width="3060" height="600" fill="#fff" stroke="#555" stroke-width="14"/>
 <path d="M4850 50 H5750 V650 H5450 V950 H4850 Z" fill="#fff" stroke="#8a5a00" stroke-width="14"/>
 <path d="M5450 650 H5750 M5450 650 V950" stroke="#8a5a00" stroke-width="30"/>
@@ -323,20 +323,21 @@ text{font-family:"Apple SD Gothic Neo","Noto Sans CJK KR","Noto Sans KR",sans-se
 <path d="M5450 950 L5710 1100" stroke="#2c5d97" stroke-width="12" stroke-dasharray="40 25"/><path d="M5450 650 A300 300 0 0 1 5710 1100" fill="none" stroke="#2c5d97" stroke-width="10" stroke-dasharray="30 20"/>
 <text x="5150" y="330" class="room-c" style="font-size:72px">하부 코너장</text>
 <text x="5150" y="440" class="room-c" style="font-size:66px">양개형 900</text>
-<rect x="5750" y="50" width="600" height="600" fill="#fff" stroke="#555" stroke-width="14"/>
-<text x="6050" y="430" class="room-c" style="font-size:62px">하부장 600</text>
+<rect x="5750" y="50" width="900" height="600" fill="#fff" stroke="#555" stroke-width="14"/>
+<rect x="5800" y="110" width="800" height="440" rx="50" class="fix"/><circle cx="6200" cy="200" r="40" class="fix-l"/>
+<text x="6200" y="430" class="room-c" style="font-size:56px">개수대(분배기 위)</text>
 <rect x="6050" y="70" width="760" height="150" fill="none" stroke="#b03a2e" stroke-width="12" stroke-dasharray="30 18"/>
-<text x="6430" y="170" class="room-c" style="font-size:40px">분배기(하부 벽쪽 · 이동 불가)</text>
-<text x="6590" y="380" class="room-c" style="font-size:70px">조리대 480</text>
-<rect x="6830" y="90" width="600" height="520" fill="#fff" stroke="#111" stroke-width="16"/><circle cx="6980" cy="250" r="95" class="fix-l"/><circle cx="7280" cy="250" r="95" class="fix-l"/><circle cx="7130" cy="470" r="110" class="fix-l"/>
-<rect x="6780" y="60" width="700" height="120" fill="none" stroke="#c0392b" stroke-width="16" stroke-dasharray="50 30"/>
-<rect x="7430" y="50" width="450" height="600" fill="#fff" stroke="#555" stroke-width="14"/>
-<text x="7655" y="350" class="room-c" style="font-size:80px" transform="rotate(-90 7655 350)">양념</text>
-<rect x="7880" y="50" width="30" height="600" fill="#fff" stroke="#555" stroke-width="14" style="fill:#ddd"/>
+<text x="6430" y="620" class="room-c" style="font-size:38px">분배기(개수대 하부 벽쪽)</text>
+<text x="6880" y="380" class="room-c" style="font-size:62px">조리대 460</text>
+<rect x="7110" y="50" width="600" height="600" fill="#fff" stroke="#555" stroke-width="14" style="fill:#eef1f7"/>
+<rect x="7110" y="90" width="600" height="520" fill="none" stroke="#111" stroke-width="16"/><circle cx="7260" cy="250" r="95" class="fix-l"/><circle cx="7560" cy="250" r="95" class="fix-l"/><circle cx="7410" cy="470" r="110" class="fix-l"/>
+<rect x="7060" y="60" width="700" height="120" fill="none" stroke="#c0392b" stroke-width="16" stroke-dasharray="50 30"/>
+<text x="7410" y="720" class="room-c" style="font-size:46px">인덕션 · 하부 식세기 600</text>
+<rect x="7710" y="50" width="200" height="600" fill="#fff" stroke="#555" stroke-width="14" style="fill:#ddd"/>
+<text x="7810" y="350" class="room-c" style="font-size:44px" transform="rotate(-90 7810 350)">200</text>
 <path d="M4850 1270 H7910 M4850 1200 V1340 M7910 1200 V1340" stroke="#c0392b" stroke-width="14"/><rect x="6380" y="1170" width="1100" height="120" fill="#fff"/><text x="6930" y="1260" class="room-c" style="font-size:85px;fill:#c0392b;font-weight:800">실측 안목 3,060</text>
 <rect x="4850" y="950" width="600" height="900" fill="#fff" stroke="#555" stroke-width="14"/>
-<rect x="4920" y="970" width="460" height="860" rx="50" class="fix"/><circle cx="5150" cy="1400" r="40" class="fix-l"/>
-<text x="5150" y="1260" class="room-c" style="font-size:62px" transform="rotate(-90 5150 1260)">개수대 860</text>
+<text x="5150" y="1400" class="room-c" style="font-size:52px" transform="rotate(-90 5150 1400)">하부장(개수대 이동)</text>
 <rect x="4850" y="1850" width="600" height="100" fill="#fff" stroke="#555" stroke-width="10" stroke-dasharray="30 20"/>
 <text x="5150" y="1920.0" class="room-c" style="font-size:46px">여유 100</text>
 <path d="M5520 950 V1950 M5480 950 H5560 M5480 1850 H5560 M5480 1950 H5560" stroke="#555" stroke-width="10"/>
@@ -348,11 +349,9 @@ text{font-family:"Apple SD Gothic Neo","Noto Sans CJK KR","Noto Sans KR",sans-se
 <text x="5150" y="2330" class="room-c" style="font-size:48px">(식탁 쪽 개방)</text>
 <path d="M4900 2550 h500" stroke="#2c5d97" stroke-width="22"/>
 <text x="5550" y="2280" class="room-c" style="font-size:40px" transform="rotate(-90 5550 2280)">수납 200</text>
-<rect x="5650" y="1950" width="600" height="600" fill="#eef1f7" stroke="#555" stroke-width="12"/>
-<text x="5950" y="2230" class="room-c" style="font-size:62px">식세기 600</text>
-<text x="5950" y="2330" class="room-c" style="font-size:40px">(반도 1,400×600 하부)</text>
-<rect x="5650" y="1385" width="600" height="565" fill="none" stroke="#2c5d97" stroke-width="10" stroke-dasharray="40 30"/>
-<text x="5950" y="1910" class="room-c" style="font-size:40px">문 열림 565</text>
+<rect x="5650" y="1950" width="600" height="600" fill="#fff" stroke="#555" stroke-width="12"/>
+<text x="5950" y="2230" class="room-c" style="font-size:62px">수납 600</text>
+<text x="5950" y="2330" class="room-c" style="font-size:40px">(식세기는 인덕션 하부로)</text>
 <path d="M5450 2470 H6250 M5450 2430 V2510 M6250 2430 V2510" stroke="#555" stroke-width="8"/>
 <text x="5850" y="2400" class="room-c" style="font-size:44px">앞면 800</text>
 <rect x="7160" y="1990" width="750" height="930" fill="#fff" stroke="#555" stroke-width="14"/>
@@ -392,14 +391,12 @@ text{font-family:"Apple SD Gothic Neo","Noto Sans CJK KR","Noto Sans KR",sans-se
 <path d="M6850 1100 L7450 1100" stroke="#8a5a00" stroke-width="10" stroke-dasharray="50 30"/><text x="7500" y="1080" class="room-c" style="font-size:60px;fill:#8a5a00;text-anchor:start">→ D07</text>
 <path d="M5650 2550 V2650" stroke="#555" stroke-width="10"/>
 <text x="5760" y="2625" class="room-c" style="font-size:44px">100</text>
-<path d="M4850 600 H7910 M4850 565 V635 M5750 565 V635 M6350 565 V635 M6830 565 V635 M7430 565 V635 M7880 565 V635 M7910 565 V635" stroke="#555" stroke-width="8"/>
+<path d="M4850 600 H7910 M4850 565 V635 M5750 565 V635 M6650 565 V635 M7110 565 V635 M7710 565 V635 M7910 565 V635" stroke="#555" stroke-width="8"/>
 <text x="5300.0" y="585" class="room-c" style="font-size:42px">900</text>
-<text x="6050.0" y="585" class="room-c" style="font-size:42px">600</text>
-<text x="6590.0" y="585" class="room-c" style="font-size:42px">480</text>
-<text x="7130.0" y="585" class="room-c" style="font-size:42px">600</text>
-<text x="7655.0" y="585" class="room-c" style="font-size:42px">450</text>
-<text x="7895.0" y="585" class="room-c" style="font-size:42px"></text>
-<text x="7895" y="720" class="room-c" style="font-size:40px">30</text>
+<text x="6200.0" y="585" class="room-c" style="font-size:42px">900</text>
+<text x="6880.0" y="585" class="room-c" style="font-size:42px">460</text>
+<text x="7410.0" y="585" class="room-c" style="font-size:42px">600</text>
+<text x="7810.0" y="585" class="room-c" style="font-size:42px">200</text>
 <path d="M5520 50 V1950 M5480 50 H5560" stroke="#555" stroke-width="10"/>
 <text x="5600" y="500" class="room-c" style="font-size:56px" transform="rotate(-90 5600 500)">900</text>
 <path d="M6320 1950 V2550 M6280 1950 H6360 M6280 2550 H6360" stroke="#555" stroke-width="10"/>
@@ -462,7 +459,7 @@ text{font-family:"Apple SD Gothic Neo","Noto Sans CJK KR","Noto Sans KR",sans-se
 <text x="1950" y="2050" class="room-c" style="font-weight:800;font-size:165px;fill:#222">G-침실</text>
 <text x="1950" y="2240" class="room-a">G · ≈10.4㎡</text>
 </g>
-<g data-room="PT" data-area-m2="0.59" data-floor="마루 · MX4200 #1">
+<g data-room="PT" data-area-m2="0.59" data-floor="마루 · MX4200 #2(노드)">
 <text x="4450" y="3560" class="room-c" style="font-weight:800;font-size:165px;fill:#222">팬트리</text>
 <text x="4450" y="3750" class="room-a">PT · ≈0.6㎡</text>
 </g>
@@ -613,16 +610,16 @@ text{font-family:"Apple SD Gothic Neo","Noto Sans CJK KR","Noto Sans KR",sans-se
 <text x="14200" y="-790" class="tb" font-weight="800">W02</text><text x="15000" y="-790" class="tb">935</text><text x="15700" y="-790" class="tb">A-08-1 발코니 외창(기존 대비 1/2) — 외벽 위치 약 Y350(실측 필요)</text>
 <text x="14200" y="-585" class="tb" font-weight="800">W03</text><text x="15000" y="-585" class="tb">1470</text><text x="15700" y="-585" class="tb">H-침실 ↔ 발코니</text>
 <text x="14200" y="-380" class="tb" font-weight="800">W04</text><text x="15000" y="-380" class="tb">2020</text><text x="15700" y="-380" class="tb">F-침실 ↔ A-08-4 — 기존 창(우측 벽에서 1,200 지점까지, 폭 2,220)을 가벽 앞까지 줄여 교체 예정, 최종 폭 미정</text>
-<text x="14200" y="-175" class="tb" font-weight="800">W05</text><text x="15000" y="-175" class="tb">2090</text><text x="15700" y="-175" class="tb">I-서재 확장부 외창확장 재결정)</text>
+<text x="14200" y="-175" class="tb" font-weight="800">W05</text><text x="15000" y="-175" class="tb">2090</text><text x="15700" y="-175" class="tb">I-서재 확장부 외창(확장 재결정)</text>
 <text x="14200" y="30" class="tb" font-weight="800">W11</text><text x="15000" y="30" class="tb">880</text><text x="15700" y="30" class="tb">I-서재 ↔ 확장부 큰창(가벽, 실내창) — 서쪽 날개벽 유지로 약 880, 폭·높이 미정</text>
 <text x="14200" y="235" class="tb" font-weight="800">W06</text><text x="15000" y="235" class="tb">3470</text><text x="15700" y="235" class="tb">거실 확장 외창</text>
 <text x="14200" y="440" class="tb" font-weight="800">W07</text><text x="15000" y="440" class="tb">2140</text><text x="15700" y="440" class="tb">A-08-4 외창</text>
 <text x="14200" y="645" class="tb" font-weight="800">W08</text><text x="15000" y="645" class="tb">680</text><text x="15700" y="645" class="tb">A-08-4 창고 외창</text>
 <text x="14200" y="850" class="tb" font-weight="800">W10</text><text x="15000" y="850" class="tb">800</text><text x="15700" y="850" class="tb">주방 돌출부 창(욕실창 크기, 실측)</text>
-<text x="14200" y="1055" class="tb" font-weight="800">W09</text><text x="15000" y="1055" class="tb">800</text><text x="15700" y="1055" class="tb">욕실A 북측창 — 막음결정 · 안쪽 단열·방습 + 타일 마감, 바깥 유리 처리는 업체 확인)</text>
-<text x="14200" y="1260" class="tb" font-weight="800">D01</text><text x="15000" y="1260" class="tb">1000</text><text x="15700" y="1260" class="tb">세대 현관문 1,000(외부 개폐) — 실측: 폭 1,000, 문 끝~남측벽 약 170(기울임 신발장 깊이),</text>
+<text x="14200" y="1055" class="tb" font-weight="800">W09</text><text x="15000" y="1055" class="tb">800</text><text x="15700" y="1055" class="tb">욕실A 북측창 — 막음(결정 · 안쪽 단열·방습 + 타일 마감, 바깥 유리 처리는 업체 확인)</text>
+<text x="14200" y="1260" class="tb" font-weight="800">D01</text><text x="15000" y="1260" class="tb">1000</text><text x="15700" y="1260" class="tb">세대 현관문 1,000(외부 개폐) — 실측: 폭 1,000, 문 끝~남측벽 약 170(기울임 신발장 깊이), </text>
 <text x="14200" y="1465" class="tb" font-weight="800">MD01</text><text x="15000" y="1465" class="tb">820</text><text x="15700" y="1465" class="tb">현관 중문(거실 쪽 개폐, 원스윙)</text>
-<text x="14200" y="1670" class="tb" font-weight="800">D02</text><text x="15000" y="1670" class="tb">720</text><text x="15700" y="1670" class="tb">G-침실 여닫이 720(서재 안쪽 개폐, 경첩 서측 — 미닫이에서 변경)</text>
+<text x="14200" y="1670" class="tb" font-weight="800">D02</text><text x="15000" y="1670" class="tb">720</text><text x="15700" y="1670" class="tb">G-침실 여닫이 720(서재 안쪽 개폐, 경첩 서측 — 미닫이에서 변경 )</text>
 <text x="14200" y="1875" class="tb" font-weight="800">D03</text><text x="15000" y="1875" class="tb">650</text><text x="15700" y="1875" class="tb">욕실A</text>
 <text x="14200" y="2080" class="tb" font-weight="800">D04</text><text x="15000" y="2080" class="tb">750</text><text x="15700" y="2080" class="tb">I-서재</text>
 <text x="14200" y="2285" class="tb" font-weight="800">D05</text><text x="15000" y="2285" class="tb">750</text><text x="15700" y="2285" class="tb">F-침실</text>
@@ -630,13 +627,13 @@ text{font-family:"Apple SD Gothic Neo","Noto Sans CJK KR","Noto Sans KR",sans-se
 <text x="14200" y="2695" class="tb" font-weight="800">D09</text><text x="15000" y="2695" class="tb">580</text><text x="15700" y="2695" class="tb">A-08-4 창고(발코니 쪽 개폐)</text>
 <text x="14200" y="2900" class="tb" font-weight="800">D10</text><text x="15000" y="2900" class="tb">285</text><text x="15700" y="2900" class="tb">팬트리 양문형(2짝, 복도 쪽 개폐) — 여닫이 → 양문형</text>
 <text x="14200" y="3105" class="tb" font-weight="800">D10b</text><text x="15000" y="3105" class="tb">285</text><text x="15700" y="3105" class="tb">팬트리 양문형 오른쪽 짝</text>
-<text x="14200" y="3310" class="tb" font-weight="800">D07</text><text x="15000" y="3310" class="tb">700</text><text x="15700" y="3310" class="tb">주방 → A-08-1 발코니 터닝도어(여닫이, 발코니 쪽 개폐 · 문짝이 옷방 쪽(남측)으로 열림,)</text>
-<text x="14200" y="3515" class="tb" font-weight="800">TD01</text><text x="15000" y="3515" class="tb">690</text><text x="15700" y="3515" class="tb">거실 확장부 ↔ A-08-4 터닝도어(여닫이, 거실에서 밀어서 발코니 쪽으로 열림 —)</text>
+<text x="14200" y="3310" class="tb" font-weight="800">D07</text><text x="15000" y="3310" class="tb">700</text><text x="15700" y="3310" class="tb">주방 → A-08-1 발코니 터닝도어(여닫이, 발코니 쪽 개폐 · 문짝이 옷방 쪽(남측)으로 열림, )</text>
+<text x="14200" y="3515" class="tb" font-weight="800">TD01</text><text x="15000" y="3515" class="tb">690</text><text x="15700" y="3515" class="tb">거실 확장부 ↔ A-08-4 터닝도어(여닫이, 거실에서 밀어서 발코니 쪽으로 열림 — )</text>
 <path class="rule" d="M14200 3715H19500"/>
 <text x="14200" y="4045" class="h2">실 면적 (벽 중심선 개략)</text>
 <text x="14200" y="4305" class="tb" font-weight="800">A-01</text><text x="15200" y="4305" class="tb">현관</text><text x="17200" y="4305" class="tb">2.7㎡</text><text x="18000" y="4305" class="tb">타일 · 북측 신발장</text>
 <text x="14200" y="4495" class="tb" font-weight="800">G</text><text x="15200" y="4495" class="tb">G-침실</text><text x="17200" y="4495" class="tb">10.4㎡</text><text x="18000" y="4495" class="tb">마루 · 팬트리1 취소로 원래 크기 · 서재→침실</text>
-<text x="14200" y="4685" class="tb" font-weight="800">PT</text><text x="15200" y="4685" class="tb">팬트리</text><text x="17200" y="4685" class="tb">0.6㎡</text><text x="18000" y="4685" class="tb">마루 · MX4200 #1</text>
+<text x="14200" y="4685" class="tb" font-weight="800">PT</text><text x="15200" y="4685" class="tb">팬트리</text><text x="17200" y="4685" class="tb">0.6㎡</text><text x="18000" y="4685" class="tb">마루 · MX4200 #2(노드)</text>
 <text x="14200" y="4875" class="tb" font-weight="800">A-04</text><text x="15200" y="4875" class="tb">욕실A</text><text x="17200" y="4875" class="tb">4.5㎡</text><text x="18000" y="4875" class="tb">타일</text>
 <text x="14200" y="5065" class="tb" font-weight="800">A-03</text><text x="15200" y="5065" class="tb">주방</text><text x="17200" y="5065" class="tb">13.2㎡</text><text x="18000" y="5065" class="tb">마루/타일 미정</text>
 <text x="14200" y="5255" class="tb" font-weight="800">A-08-1</text><text x="15200" y="5255" class="tb">주방 옆 발코니</text><text x="17200" y="5255" class="tb">2.7㎡</text><text x="18000" y="5255" class="tb">타일(비확장) · 외벽 위치 실측 필요</text>
@@ -686,6 +683,6 @@ text{font-family:"Apple SD Gothic Neo","Noto Sans CJK KR","Noto Sans KR",sans-se
 <text x="-2700" y="13710" class="note" style="font-size:130px">4. 철거 표시는 구조도면·관리주체 확인 전 계획. 단열·결로(T)는 E-01에서 관리.</text>
 <text x="-2700" y="13930" class="note" style="font-size:130px">5. 11/11 회신 반영: 욕실A·주방 돌출부 창(W09·W10), D07·TD01 터닝도어, N-01·팬트리 가벽, 욕실A 옆 X(배관).</text>
 <text x="-2700" y="14150" class="note" style="font-size:130px">6. 실사 반영: I-서재 확장(10:15 재변경 — 기존 샷시 자리 가벽 + 큰창 W11, 날개벽 옆 출입문 D11 루버 셔터 접이문, 확장부 창고는 비용 문제로 취소 — 빈 공간), 거실 확장부 서측은 벽으로 막음(TD02 삭제), 팬트리1 취소(서재 원복·현관 신발장), 안방 드레스룸 가벽 철거, H-옷방. X 공간 둘레는 외부 내력벽.</text>
-<text x="-2700" y="14370" class="note" style="font-size:130px">7. I-서재 확장부 D11 루버 셔터문·우측 가벽 제거, 좌측 가벽을 1,960까지 연장 → 문 없는 개구부 700.</text>
+<text x="-2700" y="14370" class="note" style="font-size:130px">7. : I-서재 확장부 D11 루버 셔터문·우측 가벽 제거, 좌측 가벽을 1,960까지 연장 → 문 없는 개구부 700.</text>
 </g>
 </svg>

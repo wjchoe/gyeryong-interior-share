@@ -329,20 +329,21 @@ text{font-family:"Apple SD Gothic Neo","Noto Sans CJK KR","Noto Sans KR",sans-se
 <path d="M5450 950 L5710 1100" stroke="#888888" stroke-width="12" stroke-dasharray="40 25"/><path d="M5450 650 A300 300 0 0 1 5710 1100" fill="none" stroke="#888888" stroke-width="10" stroke-dasharray="30 20"/>
 <text x="5150" y="330" class="room-c" style="font-size:72px">하부 코너장</text>
 <text x="5150" y="440" class="room-c" style="font-size:66px">양개형 900</text>
-<rect x="5750" y="50" width="600" height="600" fill="#ffffff" stroke="#888888" stroke-width="14"/>
-<text x="6050" y="430" class="room-c" style="font-size:62px">하부장 600</text>
+<rect x="5750" y="50" width="900" height="600" fill="#ffffff" stroke="#888888" stroke-width="14"/>
+<rect x="5800" y="110" width="800" height="440" rx="50" class="fix"/><circle cx="6200" cy="200" r="40" class="fix-l"/>
+<text x="6200" y="430" class="room-c" style="font-size:56px">개수대(분배기 위)</text>
 <rect x="6050" y="70" width="760" height="150" fill="none" stroke="#8d8d8d" stroke-width="12" stroke-dasharray="30 18"/>
-<text x="6430" y="170" class="room-c" style="font-size:40px">분배기(하부 벽쪽 · 이동 불가)</text>
-<text x="6590" y="380" class="room-c" style="font-size:70px">조리대 480</text>
-<rect x="6830" y="90" width="600" height="520" fill="#ffffff" stroke="#585858" stroke-width="16"/><circle cx="6980" cy="250" r="95" class="fix-l"/><circle cx="7280" cy="250" r="95" class="fix-l"/><circle cx="7130" cy="470" r="110" class="fix-l"/>
-<rect x="6780" y="60" width="700" height="120" fill="none" stroke="#909090" stroke-width="16" stroke-dasharray="50 30"/>
-<rect x="7430" y="50" width="450" height="600" fill="#ffffff" stroke="#888888" stroke-width="14"/>
-<text x="7655" y="350" class="room-c" style="font-size:80px" transform="rotate(-90 7655 350)">양념</text>
-<rect x="7880" y="50" width="30" height="600" fill="#ffffff" stroke="#888888" stroke-width="14" style="fill:#e7e7e7"/>
+<text x="6430" y="620" class="room-c" style="font-size:38px">분배기(개수대 하부 벽쪽)</text>
+<text x="6880" y="380" class="room-c" style="font-size:62px">조리대 460</text>
+<rect x="7110" y="50" width="600" height="600" fill="#ffffff" stroke="#888888" stroke-width="14" style="fill:#f5f5f5"/>
+<rect x="7110" y="90" width="600" height="520" fill="none" stroke="#585858" stroke-width="16"/><circle cx="7260" cy="250" r="95" class="fix-l"/><circle cx="7560" cy="250" r="95" class="fix-l"/><circle cx="7410" cy="470" r="110" class="fix-l"/>
+<rect x="7060" y="60" width="700" height="120" fill="none" stroke="#909090" stroke-width="16" stroke-dasharray="50 30"/>
+<text x="7410" y="720" class="room-c" style="font-size:46px">인덕션 · 하부 식세기 600</text>
+<rect x="7710" y="50" width="200" height="600" fill="#ffffff" stroke="#888888" stroke-width="14" style="fill:#e7e7e7"/>
+<text x="7810" y="350" class="room-c" style="font-size:44px" transform="rotate(-90 7810 350)">200</text>
 <path d="M4850 1270 H7910 M4850 1200 V1340 M7910 1200 V1340" stroke="#909090" stroke-width="14"/><rect x="6380" y="1170" width="1100" height="120" fill="#ffffff"/><text x="6930" y="1260" class="room-c" style="font-size:85px;fill:#909090;font-weight:800">실측 안목 3,060</text>
 <rect x="4850" y="950" width="600" height="900" fill="#ffffff" stroke="#888888" stroke-width="14"/>
-<rect x="4920" y="970" width="460" height="860" rx="50" class="fix"/><circle cx="5150" cy="1400" r="40" class="fix-l"/>
-<text x="5150" y="1260" class="room-c" style="font-size:62px" transform="rotate(-90 5150 1260)">개수대 860</text>
+<text x="5150" y="1400" class="room-c" style="font-size:52px" transform="rotate(-90 5150 1400)">하부장(개수대 이동)</text>
 <rect x="4850" y="1850" width="600" height="100" fill="#ffffff" stroke="#888888" stroke-width="10" stroke-dasharray="30 20"/>
 <text x="5150" y="1920.0" class="room-c" style="font-size:46px">여유 100</text>
 <path d="M5520 950 V1950 M5480 950 H5560 M5480 1850 H5560 M5480 1950 H5560" stroke="#888888" stroke-width="10"/>
@@ -354,11 +355,9 @@ text{font-family:"Apple SD Gothic Neo","Noto Sans CJK KR","Noto Sans KR",sans-se
 <text x="5150" y="2330" class="room-c" style="font-size:48px">(식탁 쪽 개방)</text>
 <path d="M4900 2550 h500" stroke="#888888" stroke-width="22"/>
 <text x="5550" y="2280" class="room-c" style="font-size:40px" transform="rotate(-90 5550 2280)">수납 200</text>
-<rect x="5650" y="1950" width="600" height="600" fill="#f5f5f5" stroke="#888888" stroke-width="12"/>
-<text x="5950" y="2230" class="room-c" style="font-size:62px">식세기 600</text>
-<text x="5950" y="2330" class="room-c" style="font-size:40px">(반도 1,400×600 하부)</text>
-<rect x="5650" y="1385" width="600" height="565" fill="none" stroke="#888888" stroke-width="10" stroke-dasharray="40 30"/>
-<text x="5950" y="1910" class="room-c" style="font-size:40px">문 열림 565</text>
+<rect x="5650" y="1950" width="600" height="600" fill="#ffffff" stroke="#888888" stroke-width="12"/>
+<text x="5950" y="2230" class="room-c" style="font-size:62px">수납 600</text>
+<text x="5950" y="2330" class="room-c" style="font-size:40px">(식세기는 인덕션 하부로)</text>
 <path d="M5450 2470 H6250 M5450 2430 V2510 M6250 2430 V2510" stroke="#888888" stroke-width="8"/>
 <text x="5850" y="2400" class="room-c" style="font-size:44px">앞면 800</text>
 <rect x="7160" y="1990" width="750" height="930" fill="#ffffff" stroke="#888888" stroke-width="14"/>
@@ -398,14 +397,12 @@ text{font-family:"Apple SD Gothic Neo","Noto Sans CJK KR","Noto Sans KR",sans-se
 <path d="M6850 1100 L7450 1100" stroke="#8e8e8e" stroke-width="10" stroke-dasharray="50 30"/><text x="7500" y="1080" class="room-c" style="font-size:60px;fill:#8e8e8e;text-anchor:start">→ D07</text>
 <path d="M5650 2550 V2650" stroke="#888888" stroke-width="10"/>
 <text x="5760" y="2625" class="room-c" style="font-size:44px">100</text>
-<path d="M4850 600 H7910 M4850 565 V635 M5750 565 V635 M6350 565 V635 M6830 565 V635 M7430 565 V635 M7880 565 V635 M7910 565 V635" stroke="#888888" stroke-width="8"/>
+<path d="M4850 600 H7910 M4850 565 V635 M5750 565 V635 M6650 565 V635 M7110 565 V635 M7710 565 V635 M7910 565 V635" stroke="#888888" stroke-width="8"/>
 <text x="5300.0" y="585" class="room-c" style="font-size:42px">900</text>
-<text x="6050.0" y="585" class="room-c" style="font-size:42px">600</text>
-<text x="6590.0" y="585" class="room-c" style="font-size:42px">480</text>
-<text x="7130.0" y="585" class="room-c" style="font-size:42px">600</text>
-<text x="7655.0" y="585" class="room-c" style="font-size:42px">450</text>
-<text x="7895.0" y="585" class="room-c" style="font-size:42px"></text>
-<text x="7895" y="720" class="room-c" style="font-size:40px">30</text>
+<text x="6200.0" y="585" class="room-c" style="font-size:42px">900</text>
+<text x="6880.0" y="585" class="room-c" style="font-size:42px">460</text>
+<text x="7410.0" y="585" class="room-c" style="font-size:42px">600</text>
+<text x="7810.0" y="585" class="room-c" style="font-size:42px">200</text>
 <path d="M5520 50 V1950 M5480 50 H5560" stroke="#888888" stroke-width="10"/>
 <text x="5600" y="500" class="room-c" style="font-size:56px" transform="rotate(-90 5600 500)">900</text>
 <path d="M6320 1950 V2550 M6280 1950 H6360 M6280 2550 H6360" stroke="#888888" stroke-width="10"/>
