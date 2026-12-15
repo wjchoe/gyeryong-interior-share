@@ -13,10 +13,11 @@ SHEETS = [
     ("A-00_기준평면도.pdf", "plan-v2.svg", "plan"),
     ("E-02_전원콘센트.pdf", "power/plan-power-e02.svg", "plan-tight"),
     ("E-03_네트워크.pdf", "power/plan-net-e03.svg", "plan-tight"),
+    ("조명위치도.pdf", "iot/plan-lighting-pos.svg", "plan"),
     ("E-04-2_조명배선평면도.pdf", "iot/plan-wiring-plan-e04b.svg", "e04b"),
     ("E-04_조명배선계통도.pdf", "iot/plan-wiring-e04.svg", "e04"),
 ]
-SETS = {"조명배선도_세트.pdf": ["E-04-2_조명배선평면도.pdf", "E-04_조명배선계통도.pdf"],
+SETS = {"조명배선도_세트.pdf": ["조명위치도.pdf", "E-04-2_조명배선평면도.pdf", "E-04_조명배선계통도.pdf"],
         "도면_전체.pdf": [s[0] for s in SHEETS]}
 
 if __name__ == "__main__":
