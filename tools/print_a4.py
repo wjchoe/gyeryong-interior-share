@@ -252,6 +252,10 @@ def build(sheets, src_root, out_dir, sets):
             tag = src.replace("/", "_")
             if kind in ("plan", "plan-tight"):
                 pages = plan_sheet(svg, tmp, tag, PLAN_BOX, PANEL_BOX, NOTES_BOX, tight=kind == "plan-tight")
+            elif kind == "onepage":            # 도면 옆에 범례가 이미 배치된 도면 — 전체를 1쪽에
+                one = pathlib.Path(tmp) / f"{tag}-1.pdf"
+                page([nest(svg, vbox(svg), M, M + TOP, PW - 2 * M, PH - 2 * M - TOP)], title_of(svg) or "조명 위치도", "1쪽", one)
+                pages = [one]
             elif kind == "e04b":
                 pages = e04b_sheet(svg, tmp, tag)
             else:
